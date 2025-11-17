@@ -164,7 +164,11 @@ function hintworld() {
     hintworld();
   }
 }
-
+document.addEventListener("keydown", function (e) {
+  if (e.key === "Enter") {
+    checktheworld();
+  }
+});
 hint.addEventListener("click", hintworld);
 
 check.addEventListener("click", checktheworld);
