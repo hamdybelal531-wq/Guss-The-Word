@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  margin: 60px auto;
+  width: 600px;
+  height: 100%;
+}
+.container h2 {
+  text-align: center;
+  font-size: 60px;
+}
+
+.BoxGame {
+  display: flex;
+  justify-content: space-between;
+}
+@media (max-width: 650px) {
+  .BoxGame {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .Checked {
+    width: 280px;
+    height: fit-content;
+    margin: auto;
+  }
+  .finaly {
+    margin: 0 auto 20px;
+  }
+  .container {
+    margin: 10px auto;
+    width: fit-content;
+    padding: 20px;
+  }
+  .container h2 {
+    font-size: 50px;
+  }
+}
+
+.BoxGame .worldinput .Guss {
+  margin-bottom: 10px;
+}
+.BoxGame .worldinput input {
+  width: 35px;
+  height: 35px;
+  outline: 0;
+  background-color: white;
+  border: 1px solid #eee;
+  border-bottom: 1px solid black;
+  text-align: center;
+  font-size: 30px;
+}
+.colors h3 {
+  margin: 0 auto 30px;
+  text-align: center;
+  font-size: 30px;
+}
+.colors > div {
+  display: flex;
+  margin-bottom: 20px;
+  background-color: #eee;
+  padding: 0 10px;
+}
+.colors > div > span {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  margin-top: 10px;
+}
+.colors > div > .col1 {
+  background-color: #ff9c09;
+}
+.colors > div > .col2 {
+  background-color: #09a689;
+}
+.colors > div > .col3 {
+  background-color: #272f44;
+}
+.colors > div > p {
+  text-align: center;
+  margin-left: 10px;
+}
+
+.Check {
+  background-color: #e1482c;
+  border: 0;
+  padding: 10px 60px;
+  cursor: pointer;
+  color: white;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+.Hint {
+  background-color: #007679;
+  border: 0;
+  cursor: pointer;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 5px;
+}
+
+.disabled input {
+  pointer-events: none;
+  opacity: 0.3;
+}
+
+.yes-in-pace {
+  background-color: #ff9c09 !important;
+  border: 0 !important;
+  color: white;
+}
+.yes-not-pace {
+  background-color: #09a689 !important;
+  border: 0 !important;
+  color: white;
+}
+.no {
+  background-color: #272f44 !important;
+  border: 0 !important;
+  color: white;
+}
+
+button:disabled,
+.Check:disabled,
+.Hint:disabled {
+  background-color: #aaa; /* رمادي */
+  cursor: not-allowed; /* شكل الماوس يبقى ممنوع */
+  opacity: 0.7; /* شفاف شوية */
+}
+
+.Guss:not(.disabled) input {
+  opacity: 1;
+  pointer-events: all;
+}
+.finaly {
+  text-align: center;
+  background-color: aqua;
+  padding: 20px 20px;
+  margin: 20px auto;
+  color: black;
+  font-size: 20px;
+  display: none;
+}
+.reset {
+  padding: 20px;
+  width: 100%;
+  margin: 20px 0;
+  background: #eeeeeeb0;
+  font-size: 25px;
+  border: none;
+  color: red;
+  border-radius: 10px;
+}
+.reset:hover {
+  background: #eeeeee;
+  cursor: pointer;
+}
